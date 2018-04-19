@@ -1,4 +1,4 @@
-Welcome to the venky wiki!
+
 #!/usr/bin/python
 from troposphere import Parameter, Ref, Template, Tags, If, Equals, Not, Join, GetAtt, Output
 from troposphere.constants import STRING, VPC_ID, COMMA_DELIMITED_LIST, NUMBER
